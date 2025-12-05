@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The UX Review Blog</title>
+    <link rel="icon" href="images/favicon.png" />
+    <link rel="stylesheet" href="style/style.css" />
+    <link rel="stylesheet" href="style/media.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header>
+      <div class="container">
+        <nav>
+          <div class="logo">
+            <a href="#hero"
+              ><span>the ux <span class="review">review</span></span></a
+            >
+          </div>
+
+          <input type="checkbox" id="menu-toggle" />
+
+          <label for="menu-toggle" class="menu-btn">
+            <i class="fa-solid fa-bars"></i>
+          </label>
+
+          <ul>
+            <li>
+              <a href="#">Home</a
+              ><img src="images/icons/star-solid-full.png" alt="star" />
+            </li>
+            <li>
+              <a href="#latest-articles">Latest Articles</a
+              ><img src="images/icons/star-solid-full.png" alt="star" />
+            </li>
+            <li>
+              <a href="#authors">Authors</a
+              ><img src="images/icons/star-solid-full.png" alt="star" />
+            </li>
+            <li><a href="#community">Community</a></li>
+          </ul>
+
+          <a href="#community" class="subscribe-now">Subscribe Now</a>
+
+          <div class="sidebar">
+            <div class="sidebar-top">
+              <label for="menu-toggle" class="close-btn">&times;</label>
+              <h2>menu</h2>
+            </div>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#latest-articles">Latest Articles</a></li>
+              <li><a href="#authors">Authors</a></li>
+              <li><a href="#community">Community</a></li>
+            </ul>
+            <a href="#community" class="subscribe-noww"
+              ><svg
+                class="svg-inline--fa fa-rocket mr-2"
+                aria-hidden="true"
+                focusable="false"
+                data-prefix="fas"
+                data-icon="rocket"
+                role="img"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 512 512"
+                data-fa-i2svg=""
+              >
+                <path
+                  fill="currentColor"
+                  d="M156.6 384.9L125.7 354c-8.5-8.5-11.5-20.8-7.7-32.2c3-8.9 7-20.5 11.8-33.8L24 288c-8.6 0-16.6-4.6-20.9-12.1s-4.2-16.7 .2-24.1l52.5-88.5c13-21.9 36.5-35.3 61.9-35.3l82.3 0c2.4-4 4.8-7.7 7.2-11.3C289.1-4.1 411.1-8.1 483.9 5.3c11.6 2.1 20.6 11.2 22.8 22.8c13.4 72.9 9.3 194.8-111.4 276.7c-3.5 2.4-7.3 4.8-11.3 7.2v82.3c0 25.4-13.4 49-35.3 61.9l-88.5 52.5c-7.4 4.4-16.6 4.5-24.1 .2s-12.1-12.2-12.1-20.9V380.8c-14.1 4.9-26.4 8.9-35.7 11.9c-11.2 3.6-23.4 .5-31.8-7.8zM384 168a40 40 0 1 0 0-80 40 40 0 1 0 0 80z"
+                ></path>
+              </svg>
+              Subscribe Now</a
+            >
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- End of Header Section -->
+
+    <main>
+      <!-- Start of Hero Section -->
+      <section id="hero" class="hero">
+        <div class="boxes">
+          <div class="box1"></div>
+          <div class="box2"></div>
+          <div class="box3"></div>
+        </div>
+        <div class="container">
+          <div class="hero-section">
+            <div class="hero-content">
+              <div class="button trending-now">
+                <span>🔥 TRENDING NOW</span>
+              </div>
+              <h2>
+                BRUTAL <span class="thoughts">THOUGHTS</span><br />
+                <span class="bold-ideas">BOLD IDEAS</span>
+              </h2>
+              <p>
+                Raw, unfiltered content about tech, design, and culture. No
+                sugar-coating, just pure truth that hits different.
+              </p>
+              <div class="buttons">
+                <div class="btn-wrapper">
+                  <button class="btn start-reading">
+                    <img
+                      src="images/icons/rocket-solid-full.png"
+                      alt="rocket icon"
+                    />start reading
+                  </button>
+                </div>
+                <div class="btn-wrapper">
+                  <button class="btn watch-intro">
+                    <img
+                      src="images/icons/play-solid-full.png"
+                      alt="play icon"
+                    />watch intro
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="hero-img">
+              <img src="images/hero-img.png" alt="hero image" />
+              <div class="featured-on-img">
+                <span>featured</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End of Hero Section -->
+
+      <!-- Start of latest-articles Section -->
+      <section id="latest-articles" class="latest-articles">
+        <div class="container">
+          <div class="latest-articles-content">
+            <div class="left-column">
+              <div class="header-of-content">
+                <h2>latest articles</h2>
+                <div class="button fresh-content">
+                  <span>🔥 fresh content</span>
+                </div>
+              </div>
+              <div class="articles">
+                <div class="article-wrapper">
+                  <div class="article">
+                    <div class="article-img">
+                      <img src="images/user-engagement-2.jpg" alt="article 1" />
+                      <div class="btn-btn new-btn">
+                        <span>new</span>
+                      </div>
+                    </div>
+                    <div class="article-content">
+                      <div class="btn-type tech-btn">
+                        <span>Tech</span>
+                      </div>
+                      <h4 class="h1">Why Your Website Needs More Edge</h4>
+                      <p>
+                        Exploring the psychological impact of bold, unapologetic
+                        design choices on user engagement and brand perception
+                        in the digital age.
+                      </p>
+                      <div class="info">
+                        <div class="author">
+                          <img
+                            src="images/icons/user-solid-full.png"
+                            alt="user icon"
+                          /><span>by jane doe</span>
+                        </div>
+                        <div class="date">
+                          <img
+                            src="images/icons/calendar-solid-full.png"
+                            alt="calender icon"
+                          /><span>jan 8, 2025</span>
+                        </div>
+                        <div class="time">
+                          <img
+                            src="images/icons/clock-solid-full.png"
+                            alt="time icon"
+                          /><span>5 min read</span>
+                        </div>
+                        <div class="likes">
+                          <img
+                            src="images/icons/heart-solid-full-red.png"
+                            alt="user icon"
+                          /><span class="red">127</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="article-wrapper">
+                  <div class="article">
+                    <div class="article-img">
+                      <img
+                        src="images/guide-to-typography.avif"
+                        alt="article 2"
+                      />
+                      <div class="btn-btn hot-btn">
+                        <span>hot</span>
+                      </div>
+                    </div>
+                    <div class="article-content">
+                      <div class="btn-type design-btn">
+                        <span>design</span>
+                      </div>
+                      <h4 class="h2">Typography That Screams</h4>
+                      <p>
+                        How to choose and implement bold typography that
+                        commands attention without sacrificing readability or
+                        user experience.
+                      </p>
+                      <div class="info">
+                        <div class="author">
+                          <img
+                            src="images/icons/user-solid-full.png"
+                            alt="user icon"
+                          /><span>by arnold reeve</span>
+                        </div>
+                        <div class="date">
+                          <img
+                            src="images/icons/calendar-solid-full.png"
+                            alt="calender icon"
+                          /><span>jan 6, 2025</span>
+                        </div>
+                        <div class="time">
+                          <img
+                            src="images/icons/clock-solid-full.png"
+                            alt="time icon"
+                          /><span>7 min read</span>
+                        </div>
+                        <div class="likes">
+                          <img
+                            src="images/icons/heart-solid-full-red.png"
+                            alt="user icon"
+                          /><span class="red">89</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="article-wrapper">
+                  <div class="article">
+                    <div class="article-img">
+                      <img src="images/anti-instagram.jpg" alt="article 1" />
+                      <div class="btn-btn viral-btn">
+                        <span>viral</span>
+                      </div>
+                    </div>
+                    <div class="article-content">
+                      <div class="btn-type culture-btn">
+                        <span>culture</span>
+                      </div>
+                      <h4 class="h3">The Anti-Instagram Movement</h4>
+                      <p>
+                        Young creators are abandoning polished feeds for raw,
+                        authentic content that celebrates imperfection and real
+                        human connection.
+                      </p>
+                      <div class="info">
+                        <div class="author">
+                          <img
+                            src="images/icons/user-solid-full.png"
+                            alt="user icon"
+                          /><span>by mike edge</span>
+                        </div>
+                        <div class="date">
+                          <img
+                            src="images/icons/calendar-solid-full.png"
+                            alt="calender icon"
+                          /><span>jan 4, 2025</span>
+                        </div>
+                        <div class="time">
+                          <img
+                            src="images/icons/clock-solid-full.png"
+                            alt="time icon"
+                          /><span>4 min read</span>
+                        </div>
+                        <div class="likes">
+                          <img
+                            src="images/icons/heart-solid-full-red.png"
+                            alt="user icon"
+                          /><span class="red">203</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="btn-wrapper">
+                <button class="btn load-more">
+                  <img src="images/icons/plus.png" alt="add icon" />load more
+                  articles
+                </button>
+              </div>
+            </div>
+            <div class="right-column">
+              <div class="sidebar-right">
+                <h4>trending now</h4>
+                <div class="list-info">
+                  <div class="list hover01">
+                    <div class="number c1">01</div>
+                    <div class="detail">
+                      <h5>The Death of Minimalism</h5>
+                      <p>12.5K reads • 🔥 Trending</p>
+                    </div>
+                  </div>
+                  <div class="list hover02">
+                    <div class="number c2">02</div>
+                    <div class="detail">
+                      <h5>Chaos as a Design System</h5>
+                      <p>8.2K reads • ⚡ Rising</p>
+                    </div>
+                  </div>
+                  <div class="list hover03">
+                    <div class="number c3">03</div>
+                    <div class="detail">
+                      <h5>Digital Rebellion</h5>
+                      <p>6.7K reads • 💥 Hot</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="sidebar-right">
+                <h4>categories</h4>
+                <div class="category tech">tech (24)</div>
+                <div class="category design">design (18)</div>
+                <div class="category culture">culture (15)</div>
+                <div class="category option">option (12)</div>
+                <div class="category tutorials">Tutorials (9)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End of latest-articles Section -->
+
+      <!-- Start of Authors Section -->
+      <section id="authors" class="authors">
+        <div class="container">
+          <div class="author-content">
+            <div class="title">
+              <h3>meet the authors</h3>
+              <p>The rebels behind the brutal truth</p>
+            </div>
+            <div class="author-cards">
+              <div class="author-card card1">
+                <div class="btn-btn-btn founder-btn">
+                  <span>founder</span>
+                </div>
+                <div class="author-img">
+                  <img src="images/avatar-1.jpg" alt="author 1" />
+                </div>
+                <div class="author-info">
+                  <h4 class="author1">alex brutal</h4>
+                  <span>Tech Critic & Design Rebel</span>
+                  <p>
+                    Destroying conventional wisdom one article at a time. 10+
+                    years fighting the good fight against boring design and
+                    corporate BS.
+                  </p>
+                  <div class="socials">
+                    <div class="con twitter">
+                      <a href="https://twitter.com" target="_blank">
+                        <img
+                          src="images/icons/twitter-brands-solid-full.png"
+                          alt="twitter icon"
+                      /></a>
+                    </div>
+                    <div class="con linked-in">
+                      <a href="https://linkedin.com" target="_blank">
+                        <img
+                          src="images/icons/linkedin-brands-solid-full.png"
+                          alt="linkedin icon"
+                      /></a>
+                    </div>
+                    <div class="con instagram">
+                      <a href="https://instagram.com" target="_blank">
+                        <img
+                          src="images/icons/instagram-brands-solid-full.png"
+                          alt="instagram icon"
+                      /></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="author-card card2">
+                <div class="btn-btn-btn lead-btn">
+                  <span>lead</span>
+                </div>
+                <div class="author-img">
+                  <img src="images/avatar-2.jpg" alt="author 2" />
+                </div>
+                <div class="author-info">
+                  <h4 class="author2">arnold reeve</h4>
+                  <span>UX Anarchist & Visual Provocateur</span>
+                  <p>
+                    Challenging design norms and creating chaos that actually
+                    works. Former corporate designer turned rebel with a cause.
+                  </p>
+                  <div class="socials">
+                    <div class="con twitter">
+                      <a href="https://twitter.com" target="_blank">
+                        <img
+                          src="images/icons/twitter-brands-solid-full.png"
+                          alt="twitter icon"
+                      /></a>
+                    </div>
+                    <div class="con linked-in">
+                      <a href="https://linkedin.com" target="_blank">
+                        <img
+                          src="images/icons/linkedin-brands-solid-full.png"
+                          alt="linkedin icon"
+                      /></a>
+                    </div>
+                    <div class="con instagram">
+                      <a href="https://instagram.com" target="_blank">
+                        <img
+                          src="images/icons/instagram-brands-solid-full.png"
+                          alt="instagram icon"
+                      /></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="author-card card3">
+                <div class="btn-btn-btn viral-btn">
+                  <span>viral</span>
+                </div>
+                <div class="author-img">
+                  <img src="images/avatar-3.jpg" alt="author 1" />
+                </div>
+                <div class="author-info">
+                  <h4 class="author3">mike edge</h4>
+                  <span>Cultural Critic & Trend Destroyer</span>
+                  <p>
+                    Dissecting digital culture and exposing the truth behind
+                    viral trends. No filter, just facts that cut through the
+                    noise.
+                  </p>
+                  <div class="socials">
+                    <div class="con twitter">
+                      <a href="https://twitter.com" target="_blank">
+                        <img
+                          src="images/icons/twitter-brands-solid-full.png"
+                          alt="twitter icon"
+                      /></a>
+                    </div>
+                    <div class="con linked-in">
+                      <a href="https://linkedin.com" target="_blank">
+                        <img
+                          src="images/icons/linkedin-brands-solid-full.png"
+                          alt="linkedin icon"
+                      /></a>
+                    </div>
+                    <div class="con instagram">
+                      <a href="https://instagram.com" target="_blank">
+                        <img
+                          src="images/icons/instagram-brands-solid-full.png"
+                          alt="instagram icon"
+                      /></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End of Authors Section -->
+
+      <!-- Start of Community Section -->
+      <section id="community" class="community">
+        <div class="container">
+          <div class="community-content">
+            <div class="title">
+              <h3>JOIN THE REBELLION</h3>
+              <p>Where rebels gather to change the digital world</p>
+            </div>
+            <div class="community-container">
+              <div class="community-left">
+                <h4>BECOME PART OF SOMETHING BIGGER</h4>
+                <p>
+                  Join thousands of designers, developers, and digital rebels
+                  who are tired of the same old boring content. Our community is
+                  where raw ideas meet bold execution and real change happens.
+                </p>
+                <div class="list-info">
+                  <div class="list">
+                    <div class="list-img check">
+                      <img
+                        src="images/icons/check-solid-full.png"
+                        alt="check icon"
+                      />
+                    </div>
+                    <span
+                      >Weekly brutal insights newsletter with exclusive
+                      content</span
+                    >
+                  </div>
+                  <div class="list">
+                    <div class="list-img discord">
+                      <img
+                        src="images/icons/discord-brands-solid-full.png"
+                        alt="discord icon"
+                      />
+                    </div>
+                    <span
+                      >Exclusive community Discord access for real-time
+                      discussions</span
+                    >
+                  </div>
+                  <div class="list">
+                    <div class="list-img star">
+                      <img
+                        src="images/icons/star-solid-full-white.png"
+                        alt="star icon"
+                      />
+                    </div>
+                    <span
+                      >Early access to new articles before they go public</span
+                    >
+                  </div>
+                  <div class="list">
+                    <div class="list-img pen">
+                      <img
+                        src="images/icons/pen-solid-full.png"
+                        alt="pen icon"
+                      />
+                    </div>
+                    <span>Submit your own brutal takes and get featured</span>
+                  </div>
+                </div>
+                <div class="btn-wrapper">
+                  <button class="btn join-now">
+                    <img
+                      src="images/icons/rocket-solid-full.png"
+                      alt="add icon"
+                    />join now - it's free
+                  </button>
+                </div>
+              </div>
+              <div class="community-right">
+                <h5>WHAT REBELS ARE SAYING</h5>
+                <div class="review color1">
+                  <p>
+                    "Finally, a blog that tells it like it is. No corporate BS,
+                    just pure truth about what's really happening in tech. This
+                    is the wake-up call our industry needed."
+                  </p>
+                  <div class="user-info">
+                    <div class="user-img">
+                      <img src="images/avatar-4.avif" alt="user 1" />
+                    </div>
+                    <div class="user-data">
+                      <span class="name">Mark T.</span>
+                      <span>Senior Designer at Meta</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="review color2">
+                  <p>
+                    "The UX Review changed how I think about design. It's raw,
+                    honest, and exactly what our industry needs. Every article
+                    challenges my assumptions."
+                  </p>
+                  <div class="user-info">
+                    <div class="user-img">
+                      <img src="images/avatar-5.jpg" alt="user 1" />
+                    </div>
+                    <div class="user-data">
+                      <span class="name">ALEX M.</span>
+                      <span>Lead Developer at Stripe</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="review color3">
+                  <p>
+                    "The most authentic voice in digital culture. Every article
+                    challenges my assumptions and makes me think differently
+                    about the work I do."
+                  </p>
+                  <div class="user-info">
+                    <div class="user-img">
+                      <img src="images/avatar-6.avif" alt="user 1" />
+                    </div>
+                    <div class="user-data">
+                      <span class="name">James K.</span>
+                      <span>Creative Director at Adobe</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End of Community Section -->
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-container">
+          <div class="footer-about">
+            <div class="logo-name">
+              <div class="logo-img">
+                <img src="images/icons/pen-nib-solid-full.png" alt="pen icon" />
+              </div>
+              <span>The UX Review</span>
+            </div>
+            <p>
+              Raw, unfiltered thoughts on tech, design, and digital culture. No
+              compromise, no corporate speak, just brutal truth that matters.
+            </p>
+          </div>
+          <div class="footer-categories">
+            <h4>Categories</h4>
+            <ul>
+              <li><a href="#">Tech</a></li>
+              <li><a href="#">Design</a></li>
+              <li><a href="#">Culture</a></li>
+              <li><a href="#">Option</a></li>
+              <li><a href="#">Tutorials</a></li>
+            </ul>
+          </div>
+          <div class="footer-newsletter">
+            <h4>Newsletter</h4>
+            <p>
+              Get brutal insights delivered weekly. No spam, just truth that
+              cuts through the noise.
+            </p>
+            <div class="form">
+              <input type="email" placeholder="Your Email Address" />
+              <button>Subscribe</button>
+            </div>
+          </div>
+        </div>
+        <div class="footer-copyright">
+          <p>© 2025 The UX Review. ALL RIGHTS RESERVED. STAY BRUTAL.</p>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
